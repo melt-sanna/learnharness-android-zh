@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>从看懂一道题，到自己讲清楚。</strong><br>
-  让 AI 分步讲解，自己动手练。<br>用知识图谱串起概念，用闪卡复习。
+  让 AI 分步讲解，自己动手练。<br>用图谱串起概念，用闪卡复习。
 </p>
 
 <p align="center">
   <a href="https://github.com/melt-sanna/learnharness-android-zh/releases/download/v0.8.0-r7/LearnHarness-student-mobile-0.8.0-r7-arm64.apk"><img src="assets/download.png" width="272" alt="下载 LearnHarness 安卓 r7 安装包"></a><br>
-  <a href="https://github.com/melt-sanna/learnharness-android-zh/releases/download/v0.8.0-r7/LearnHarness-student-mobile-0.8.0-r7-arm64.apk"><strong>直接下载 APK · 102.6 MiB</strong></a>　·　<a href="https://github.com/melt-sanna/learnharness-android-zh/releases/tag/v0.8.0-r7">发布说明</a>
+  <a href="https://github.com/melt-sanna/learnharness-android-zh/releases/download/v0.8.0-r7/LearnHarness-student-mobile-0.8.0-r7-arm64.apk"><strong>下载 APK · 102.6 MiB</strong></a> · <a href="https://github.com/melt-sanna/learnharness-android-zh/releases/tag/v0.8.0-r7">发布说明</a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <details>
-<summary><strong>电脑上浏览？展开用手机扫码下载</strong></summary>
+<summary><strong>展开二维码，用手机扫码下载</strong></summary>
 
 <p align="center">
   <a href="https://github.com/melt-sanna/learnharness-android-zh/releases/download/v0.8.0-r7/LearnHarness-student-mobile-0.8.0-r7-arm64.apk"><img src="assets/r7-qr.png" width="195" alt="扫码直接下载 r7 ARM64 APK"></a><br>
